@@ -1,11 +1,11 @@
 {
   "application": "The Bank of Mandoria — Royal Archives",
   "version": 1,
-  "publishedAt": "2026-12-01T20:56:43.896Z",
+  "publishedAt": "2026-12-01T21:30:18.185Z",
   "treasury": {
     "accounts": 0,
-    "totalWealth": 1000001000,
-    "population": 2
+    "totalWealth": 1000101000,
+    "population": 3
   },
   "citizens": [
     {
@@ -25,12 +25,22 @@
       "socialStatus": "Wealthy",
       "balance": 1000000500,
       "biography": ""
+    },
+    {
+      "name": "Ellen Falterton",
+      "occupation": "City Council member of Eastport",
+      "residence": "Eastport",
+      "family": "Falterton's",
+      "socialStatus": "Wealthy",
+      "balance": 100000,
+      "biography": ""
     }
   ],
   "locations": [],
   "families": [
     "Caricofe",
-    "Beaumont's"
+    "Beaumont's",
+    "Falterton's"
   ],
   "accounts": [],
   "transactions": null
