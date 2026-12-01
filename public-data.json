@@ -1,0 +1,37 @@
+{
+  "application": "The Bank of Mandoria — Royal Archives",
+  "version": 1,
+  "publishedAt": "2026-12-01T20:56:43.896Z",
+  "treasury": {
+    "accounts": 0,
+    "totalWealth": 1000001000,
+    "population": 2
+  },
+  "citizens": [
+    {
+      "name": "Max Caricofe",
+      "occupation": "Farmer",
+      "residence": "Eastport",
+      "family": "Caricofe",
+      "socialStatus": "",
+      "balance": 500,
+      "biography": ""
+    },
+    {
+      "name": "Cameron Beaumont",
+      "occupation": "Investor/CEO of Air Mandorian",
+      "residence": "Higginsford",
+      "family": "Beaumont's",
+      "socialStatus": "Wealthy",
+      "balance": 1000000500,
+      "biography": ""
+    }
+  ],
+  "locations": [],
+  "families": [
+    "Caricofe",
+    "Beaumont's"
+  ],
+  "accounts": [],
+  "transactions": null
+}

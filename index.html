@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#292018">
+<title>The Bank of Mandoria — Public Royal Archives</title><link rel="stylesheet" href="public.css"><script src="public.js" defer></script>
+</head>
+<body>
+<header class="masthead"><div class="crest">♛<span>M</span></div><p class="eyebrow">ROYAL CHARTER · PUBLIC REGISTER</p><h1>THE BANK OF MANDORIA</h1><p class="subtitle">The Royal Treasury &amp; Public Archives</p><p class="charter">An official record, preserved by authority of the Crown</p></header>
+<nav aria-label="Public archive navigation"><a href="#treasury">Royal Treasury</a><a href="#citizens">Citizen Registry</a><a href="#locations">Location Explorer</a><a href="#families">Family Registry</a><a href="#wealth">Wealth Ledger</a><a href="#census">Royal Census</a></nav>
+<main>
+<section id="notice" class="notice" hidden></section>
+<section id="treasury" class="paper"><p class="eyebrow">THE ROYAL TREASURY</p><h2>Treasury Overview</h2><div class="stats"><article><small>PUBLIC WEALTH</small><strong id="wealth">—</strong></article><article><small>PUBLIC CITIZENS</small><strong id="population">—</strong></article><article><small>REGISTERED PLACES</small><strong id="placeCount">—</strong></article></div><p id="published"></p><div id="txSummary"></div></section>
+<section id="citizens" class="paper"><p class="eyebrow">THE CITIZEN REGISTRY</p><h2>Citizens of Mandoria</h2><div class="filters"><input id="citizenSearch" type="search" placeholder="Search citizens"><select id="occupation"><option value="">All occupations</option></select><select id="locationFilter"><option value="">All locations</option></select></div><div class="table-wrap"><table><thead><tr><th>Name</th><th>Occupation</th><th>Residence</th><th>Family</th><th>Social standing</th><th>Wealth</th><th>Biography</th></tr></thead><tbody id="citizenRows"></tbody></table></div><p id="noCitizens" class="quiet" hidden>No public citizen records.</p></section>
+<section id="locations" class="paper"><p class="eyebrow">GEOGRAPHICAL REGISTER</p><h2>Location Explorer</h2><input id="locationSearch" type="search" placeholder="Find a region, town, or district"><div class="columns"><div id="locationTree" class="tree"></div><div id="locationDetail" class="detail"><p class="quiet">Choose a location to view its public register.</p></div></div></section>
+<section id="families" class="paper"><p class="eyebrow">HOUSES &amp; KINSHIPS</p><h2>Family Registry</h2><div id="familyList" class="families"></div></section>
+<section id="wealth" class="paper"><p class="eyebrow">PUBLIC WEALTH REGISTER</p><h2>Wealth Ledger</h2><div class="columns"><div><h3>Greatest fortunes</h3><ol id="richest"></ol></div><div><h3>Most modest fortunes</h3><ol id="poorest"></ol></div></div></section>
+<section id="census" class="paper"><p class="eyebrow">THE ROYAL CENSUS</p><h2>Population Statistics</h2><div id="censusStats"></div></section>
+</main><footer>An Official Record of the Kingdom of Mandoria.<small>This is a published read-only archive. Last updated <span id="footerDate">—</span>.</small></footer>
+</body></html>
