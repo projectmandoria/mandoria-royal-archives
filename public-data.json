@@ -1,11 +1,11 @@
 {
   "application": "The Bank of Mandoria — Royal Archives",
   "version": 1,
-  "publishedAt": "2026-12-01T21:30:18.185Z",
+  "publishedAt": "2026-12-02T19:15:42.627Z",
   "treasury": {
-    "accounts": 0,
-    "totalWealth": 1000101000,
-    "population": 3
+    "accounts": 4,
+    "totalWealth": 1000106750,
+    "population": 4
   },
   "citizens": [
     {
@@ -13,18 +13,14 @@
       "occupation": "Farmer",
       "residence": "Eastport",
       "family": "Caricofe",
-      "socialStatus": "",
-      "balance": 500,
-      "biography": ""
+      "balance": 850
     },
     {
       "name": "Cameron Beaumont",
       "occupation": "Investor/CEO of Air Mandorian",
       "residence": "Higginsford",
       "family": "Beaumont's",
-      "socialStatus": "Wealthy",
-      "balance": 1000000500,
-      "biography": ""
+      "balance": 1000000500
     },
     {
       "name": "Ellen Falterton",
@@ -34,14 +30,39 @@
       "socialStatus": "Wealthy",
       "balance": 100000,
       "biography": ""
+    },
+    {
+      "name": "Bearski",
+      "occupation": "Mayor (of Eastport)",
+      "residence": "Eastport",
+      "family": "Bearski's",
+      "balance": 5400
     }
   ],
   "locations": [],
   "families": [
     "Caricofe",
     "Beaumont's",
-    "Falterton's"
+    "Falterton's",
+    "Bearski's"
   ],
-  "accounts": [],
+  "accounts": [
+    {
+      "balance": 850,
+      "type": "Personal"
+    },
+    {
+      "balance": 1000000500,
+      "type": "Personal"
+    },
+    {
+      "balance": 500,
+      "type": "Personal"
+    },
+    {
+      "balance": 5400,
+      "type": "Personal"
+    }
+  ],
   "transactions": null
 }
