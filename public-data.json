@@ -1,11 +1,11 @@
 {
   "application": "The Bank of Mandoria — Royal Archives",
   "version": 1,
-  "publishedAt": "2026-12-02T19:15:42.627Z",
+  "publishedAt": "2026-12-04T18:23:23.703Z",
   "treasury": {
-    "accounts": 4,
-    "totalWealth": 1000106750,
-    "population": 4
+    "accounts": 6,
+    "totalWealth": 1000107720,
+    "population": 6
   },
   "citizens": [
     {
@@ -37,9 +37,34 @@
       "residence": "Eastport",
       "family": "Bearski's",
       "balance": 5400
+    },
+    {
+      "name": "Guy",
+      "occupation": "Laundromat worker",
+      "residence": "Higginsford",
+      "family": "",
+      "balance": 400
+    },
+    {
+      "name": "Coco",
+      "occupation": "Farmer",
+      "residence": "Easport",
+      "family": "",
+      "balance": 570
     }
   ],
-  "locations": [],
+  "locations": [
+    {
+      "id": "55117eeb-784f-4cc4-a779-963389a7160c",
+      "parentId": null,
+      "name": "Eastport"
+    },
+    {
+      "id": "f7c2a0c1-35e6-440f-a196-c620da9d6f57",
+      "parentId": null,
+      "name": "Higginsford"
+    }
+  ],
   "families": [
     "Caricofe",
     "Beaumont's",
@@ -48,19 +73,27 @@
   ],
   "accounts": [
     {
-      "balance": 850,
+      "balance": 1850,
       "type": "Personal"
     },
     {
-      "balance": 1000000500,
+      "balance": 1000005500,
       "type": "Personal"
     },
     {
-      "balance": 500,
+      "balance": 750,
       "type": "Personal"
     },
     {
-      "balance": 5400,
+      "balance": 5650,
+      "type": "Personal"
+    },
+    {
+      "balance": 400,
+      "type": "Personal"
+    },
+    {
+      "balance": 570,
       "type": "Personal"
     }
   ],
